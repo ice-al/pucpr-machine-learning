@@ -11,3 +11,9 @@ Os notebooks leem o arquivo `csgo_round_snapshots.xlsx`, versão em Excel do dat
 Análise exploratória, preparação dos dados e treino de um primeiro modelo de classificação, avaliado pela acurácia na base de teste.
 
 - Notebook: [AS1_CSGO_ML.ipynb](AS1_CSGO_ML.ipynb)
+
+## Atividade Somativa 2
+
+Continuação da Parte I: fluxo de trabalho reorganizado em um Pipeline do scikit-learn e avaliação com métricas mais completas (matriz de confusão, precisão, revocação e curva ROC/AUC), incluindo comparação com LightGBM.
+
+- Notebook: [AS2_CSGO_ML.ipynb](AS2_CSGO_ML.ipynb)
